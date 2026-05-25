@@ -82,7 +82,7 @@ NumPy • Pandas • Scikit-learn • TensorFlow • OpenCV • Matplotlib
 
 | 🎯 | Achievement |
 |---|---|
-| 📈 | **CGPA: 9.66** — Academic Excellence |
+// | 📈 | **CGPA: 9.66** — Academic Excellence |
 | 🌸 | **GSSoC Extended Contributor** — 60+ Pull Requests Merged |
 | 🛒 | **Shopify Developer Intern** — 30% performance improvement achieved |
 | 🎨 | **UI/UX Intern + Web Dev Intern** |
