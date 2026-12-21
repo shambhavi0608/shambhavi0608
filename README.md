@@ -1,9 +1,9 @@
 # Shambhavi Trivedi
-### Software Developer · Full-Stack Development · Data & Technology
+### Software Developer | Full-Stack Development | Data & Technology
 
 <p align="center">
   <a href="https://portfolio-akrx.onrender.com/">
-    <img src="https://img.shields.io/badge/EXPLORE_MY_PORTFOLIO-8B78C6?style=for-the-badge&logo=vercel&logoColor=white" alt="Explore Portfolio"/>
+    <img src="https://img.shields.io/badge/EXPLORE_MY_PORTFOLIO-8B78C6?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Explore Portfolio"/>
   </a>
   <a href="https://github.com/shambhavi0608?tab=repositories">
     <img src="https://img.shields.io/badge/VIEW_PROJECTS-D8A6C1?style=for-the-badge&logo=github&logoColor=white" alt="View Projects"/>
@@ -12,59 +12,68 @@
 
 ---
 
-## About
+## About Me
 
-Computer Science undergraduate at **SRM University, KTR, Chennai**, interested in building useful software through full-stack development, backend engineering, and thoughtful user experiences.
+I'm a Computer Science undergraduate at **SRM University, KTR, Chennai**, passionate about software development, full-stack engineering, and building practical technology solutions.
 
-I enjoy transforming ideas into working products — from backend logic and database design to responsive interfaces.
+I enjoy turning ideas into functional applications by combining backend development, database management, and intuitive user interfaces.
 
-- Focused on Java, web technologies and clean UI/UX.
-- Interested in software engineering and practical problem-solving.
-- Exploring backend APIs, design patterns and collaborative development.
-- Continuously learning by building and improving projects.
+- Interested in Java, full-stack development, and backend engineering.
+- Enjoy building responsive and user-friendly applications.
+- Exploring software design patterns, APIs, and database-driven systems.
+- Focused on continuous learning through hands-on projects and collaboration.
 
-## Selected Projects
+## Featured Projects
 
 | Project | Description | Technologies |
 |---|---|---|
-| Hospital Management System | Hospital management application | Java, MySQL |
-| Real-Time Chat App | Real-time messaging application | MERN, Socket.io |
-| Greedy Duel Game | Interactive desktop game | JavaFX |
-| Study Planner App | Study and task management application | Java Swing, SQL |
-| Portfolio | Personal developer portfolio | Next.js, React, TypeScript |
+| **Hospital Management System** | A desktop application for managing hospital operations and records. | Java, MySQL |
+| **Real-Time Chat Application** | A real-time messaging application with instant communication. | MERN Stack, Socket.io |
+| **Greedy Duel Game** | An interactive desktop game built with JavaFX. | Java, JavaFX |
+| **Study Planner App** | An application for organizing study schedules and tasks. | Java Swing, SQL |
+| **Developer Portfolio** | A personal portfolio showcasing projects, skills, and experience. | Next.js, React, TypeScript |
 
-**Live Portfolio:** https://portfolio-akrx.onrender.com/
+<p align="center">
+  <a href="https://github.com/shambhavi0608?tab=repositories">
+    <img src="https://img.shields.io/badge/Explore_All_Repositories-8B78C6?style=for-the-badge&logo=github&logoColor=white" alt="Explore Repositories"/>
+  </a>
+</p>
 
-## Tech Stack
+## Technical Skills
 
-**Languages**
+**Programming Languages**
 
 Java · Python · JavaScript · C++
 
-**Web Development**
+**Frontend Development**
 
-React · Next.js · MERN · HTML · CSS
+HTML · CSS · React · Next.js
 
-**Backend & Database**
+**Backend Development**
 
-Node.js · Express · MySQL · SQL · Socket.io
+Node.js · Express.js · REST APIs · Socket.io
 
-**Tools**
+**Databases**
+
+MySQL · SQL
+
+**Developer Tools**
 
 Git · GitHub · VS Code
 
 ## Currently Exploring
 
-- Backend API development
+- Backend API development and integration
+- Advanced Java and object-oriented design patterns
+- Full-stack application architecture
 - Open-source collaboration
-- Advanced Java design patterns
-- Full-stack application development
+- Building scalable and maintainable software
 
-## A Little More
+## Experience & Achievements
 
-During my internship, I contributed to improving website loading performance by **30%**.
-
-I believe good software is not just about writing code — it's about making products reliable, usable and meaningful.
+- Contributed to website performance improvements during an internship, helping achieve a **30% improvement in loading performance**.
+- Built projects involving application development, database integration, and interactive user interfaces.
+- Continuously developing practical software engineering skills through hands-on implementation.
 
 ## Let's Connect
 
@@ -75,7 +84,7 @@ I believe good software is not just about writing code — it's about making pro
   <a href="https://github.com/shambhavi0608">
     <img src="https://img.shields.io/badge/GitHub-D8A6C1?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
   </a>
-  <a href="https://www.linkedin.com/">
+  <a href="https://www.linkedin.com/" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-B7A5D8?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
   </a>
 </p>
@@ -83,7 +92,7 @@ I believe good software is not just about writing code — it's about making pro
 ---
 
 <p align="center">
-  <i>Building, learning and creating — one project at a time.</i>
+  <i>Building, learning, and creating — one project at a time.</i>
 </p>
 
 <p align="center">
