@@ -9,7 +9,7 @@
 
 <br/>
 
-<img src="./assets/hero.png" width="88%" alt="Illustration of Shambhavi coding at her desk with a pink bow, lavender blossoms and two monitors" />
+<img src="./hero.png" width="88%" alt="Illustration of Shambhavi coding at her desk with a pink bow, lavender blossoms and two monitors" />
 
 <h3>Software Developer · Full-Stack Enthusiast · Creative Problem Solver</h3>
 
