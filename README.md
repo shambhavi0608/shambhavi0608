@@ -15,7 +15,7 @@
 <p>
   <a href="https://portfolio-akrx.onrender.com/"><img src="https://img.shields.io/badge/Portfolio-D8A6C1?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
   <a href="https://www.linkedin.com/in/shambhavi-trivedi0608/"><img src="https://img.shields.io/badge/LinkedIn-8B78C6?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="mailto:trivedishambhavi5@gmail.com"><img src="https://img.shields.io/badge/Email-B7A5D8?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+  <a href="trivedishambhavi5@gmail.com"><img src="https://img.shields.io/badge/Email-B7A5D8?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
   <a href="https://leetcode.com/u/trivedishambhavi5/"><img src="https://img.shields.io/badge/LeetCode-D8A6C1?style=for-the-badge&logo=leetcode&logoColor=white" alt="LeetCode" /></a>
 </p>
 
