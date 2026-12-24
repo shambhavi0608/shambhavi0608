@@ -1,4 +1,4 @@
-<div align="center">
+ <div align="center">
 
 <a href="https://portfolio-akrx.onrender.com/">
   <img src="https://readme-typing-svg.herokuapp.com?font=Montserrat&weight=600&size=28&duration=3000&pause=900&color=B7A5D8&center=true&vCenter=true&width=900&lines=Hi%2C+I'm+Shambhavi+Trivedi+%F0%9F%8C%B8;Java+Developer+%7C+MERN+Stack+Developer;Full-Stack+Developer;AI%2FML+Developer+%7C+Data+Analyst;Turning+Ideas+Into+Real+Products+%E2%9C%A8" alt="Typing introduction" />
@@ -12,12 +12,23 @@
 
 <p><b>🎓 Computer Science Undergraduate · SRM University, KTR – Chennai · CGPA 9.69</b></p>
 
-<p>
-  <a href="https://portfolio-akrx.onrender.com/"><img src="https://img.shields.io/badge/Portfolio-D8A6C1?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
-  <a href="https://www.linkedin.com/in/shambhavi-trivedi0608/"><img src="https://img.shields.io/badge/LinkedIn-8B78C6?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="trivedishambhavi5@gmail.com"><img src="https://img.shields.io/badge/Email-B7A5D8?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-  <a href="https://leetcode.com/u/trivedishambhavi5/"><img src="https://img.shields.io/badge/LeetCode-D8A6C1?style=for-the-badge&logo=leetcode&logoColor=white" alt="LeetCode" /></a>
-</p>
+<br/>
+
+<a href="https://portfolio-akrx.onrender.com/">
+  <img src="https://img.shields.io/badge/🌐_Portfolio-7C5CBF?style=for-the-badge&logoColor=white" alt="Portfolio" />
+</a>
+<a href="https://www.linkedin.com/in/shambhavi-trivedi0608/">
+  <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+</a>
+<a href="mailto:trivedishambhavi5@gmail.com">
+  <img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+</a>
+<a href="https://leetcode.com/u/trivedishambhavi5/">
+  <img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode" />
+</a>
+<a href="https://github.com/shambhavi0608">
+  <img src="https://img.shields.io/badge/GitHub-24292F?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+</a>
 
 </div>
 
@@ -42,7 +53,9 @@ public class Shambhavi implements Developer {
     String[] dataAndAI = {"AI/ML", "Data Analytics"};
     String[] learning  = {"Backend APIs", "Open Source", "Advanced Java Design Patterns"};
 
-    public String motto() { return "Clean code. Thoughtful UI. Real impact."; }
+    public String motto() {
+        return "Clean code. Thoughtful UI. Real impact.";
+    }
 }
 ```
 
@@ -65,7 +78,9 @@ public class Shambhavi implements Developer {
 | 🌐 **Job Portals & Web Games** | Responsive web projects | `HTML` `CSS` `JavaScript` | Web |
 
 <div align="center">
-  <a href="https://portfolio-akrx.onrender.com/"><img src="https://img.shields.io/badge/See_all_projects_on_my_portfolio-8B78C6?style=for-the-badge" alt="View all projects" /></a>
+  <a href="https://portfolio-akrx.onrender.com/">
+    <img src="https://img.shields.io/badge/Explore_All_Projects-7C5CBF?style=for-the-badge&logo=googlechrome&logoColor=white" alt="View all projects" />
+  </a>
 </div>
 
 ---
@@ -73,26 +88,48 @@ public class Shambhavi implements Developer {
 ## 💻 Technical Skills
 
 **Programming Languages**
-<br/><img src="https://skillicons.dev/icons?i=java,python,js,cpp" alt="Java, Python, JavaScript, C++" />
+
+<p>
+  <img src="https://skillicons.dev/icons?i=java,python,js" alt="Java, Python, JavaScript" />
+</p>
 
 **Full-Stack & Web Development**
-<br/><img src="https://skillicons.dev/icons?i=react,nextjs,nodejs,express,html,css,tailwind" alt="React, Next.js, Node.js, Express, HTML, CSS, Tailwind" />
-<br/><sub>MERN Stack · React · Next.js · Node.js · Express.js · HTML · CSS · Tailwind CSS</sub>
+
+<p>
+  <img src="https://skillicons.dev/icons?i=react,nextjs,nodejs,express,html,css,tailwind" alt="React, Next.js, Node.js, Express, HTML, CSS, Tailwind" />
+</p>
+
+<sub>MERN Stack · React · Next.js · Node.js · Express.js · HTML · CSS · Tailwind CSS</sub>
 
 **Backend & Databases**
-<br/><img src="https://skillicons.dev/icons?i=mysql,mongodb" alt="MySQL, MongoDB" />
-<br/><sub>REST APIs · MySQL · MongoDB · SQL · Socket.io</sub>
+
+<p>
+  <img src="https://skillicons.dev/icons?i=mysql,mongodb" alt="MySQL, MongoDB" />
+</p>
+
+<sub>REST APIs · MySQL · MongoDB · SQL · Socket.io</sub>
 
 **AI & Machine Learning**
-<br/><img src="https://skillicons.dev/icons?i=python,tensorflow,opencv" alt="Python, TensorFlow, OpenCV" />
-<br/><sub>Python · TensorFlow · OpenCV · YOLOv8 · Scikit-learn</sub>
+
+<p>
+  <img src="https://skillicons.dev/icons?i=python,tensorflow,opencv" alt="Python, TensorFlow, OpenCV" />
+</p>
+
+<sub>Python · TensorFlow · OpenCV · YOLOv8 · Scikit-learn</sub>
 
 **Data Analytics**
-<br/><img src="https://skillicons.dev/icons?i=python,pandas,numpy,matplotlib" alt="Python, Pandas, NumPy, Matplotlib" />
-<br/><sub>Python · Pandas · NumPy · Matplotlib · Data Analysis · Data Visualization</sub>
+
+<p>
+  <img src="https://skillicons.dev/icons?i=python,pandas,numpy,matplotlib" alt="Python, Pandas, NumPy, Matplotlib" />
+</p>
+
+<sub>Python · Pandas · NumPy · Matplotlib · Data Analysis · Data Visualization</sub>
 
 **Developer Tools**
-<br/><img src="https://skillicons.dev/icons?i=git,github,vscode,aws,vercel,netlify,figma" alt="Git, GitHub, VS Code, AWS, Vercel, Netlify, Figma" />
+
+<p>
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,aws,vercel,netlify,figma" alt="Git, GitHub, VS Code, AWS, Vercel, Netlify, Figma" />
+</p>
 
 ---
 
@@ -139,14 +176,29 @@ public class Shambhavi implements Developer {
 
 I'm open to internships, collaborations and open-source work. If you have something interesting to build, say hi.
 
-<a href="https://portfolio-akrx.onrender.com/"><img src="https://img.shields.io/badge/Visit_My_Live_Portfolio-D8A6C1?style=for-the-badge" alt="Live portfolio" /></a>
 <br/>
-<a href="https://www.linkedin.com/in/shambhavi-trivedi0608/"><img src="https://img.shields.io/badge/LinkedIn-8B78C6?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-<a href="mailto:trivedishambhavi5@gmail.com"><img src="https://img.shields.io/badge/Email-B7A5D8?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-<a href="https://github.com/shambhavi0608"><img src="https://img.shields.io/badge/GitHub-292033?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
-<a href="https://leetcode.com/u/trivedishambhavi5/"><img src="https://img.shields.io/badge/LeetCode-D8A6C1?style=for-the-badge&logo=leetcode&logoColor=white" alt="LeetCode" /></a>
+
+<a href="https://portfolio-akrx.onrender.com/">
+  <img src="https://img.shields.io/badge/Visit_My_Live_Portfolio-7C5CBF?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Live portfolio" />
+</a>
 
 <br/><br/>
+
+<a href="https://www.linkedin.com/in/shambhavi-trivedi0608/">
+  <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+</a>
+<a href="mailto:trivedishambhavi5@gmail.com">
+  <img src="https://img.shields.io/badge/Email_Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+</a>
+<a href="https://github.com/shambhavi0608">
+  <img src="https://img.shields.io/badge/GitHub-24292F?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+</a>
+<a href="https://leetcode.com/u/trivedishambhavi5/">
+  <img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode" />
+</a>
+
+<br/><br/>
+
 <i>Building with curiosity, creating with purpose, and learning every day. ✨</i>
 
 </div>
